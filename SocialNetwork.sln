@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocialNetwork", "SocialNetwork\SocialNetwork.csproj", "{4E6A64C6-7959-4946-8647-657C6A14A76D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocialNetwork.Tests", "SocialNetwork.Tests\SocialNetwork.Tests.csproj", "{278A1386-70C4-4EC9-ADC5-DF180B8634C1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E6A64C6-7959-4946-8647-657C6A14A76D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E6A64C6-7959-4946-8647-657C6A14A76D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E6A64C6-7959-4946-8647-657C6A14A76D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E6A64C6-7959-4946-8647-657C6A14A76D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{278A1386-70C4-4EC9-ADC5-DF180B8634C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{278A1386-70C4-4EC9-ADC5-DF180B8634C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{278A1386-70C4-4EC9-ADC5-DF180B8634C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{278A1386-70C4-4EC9-ADC5-DF180B8634C1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CC65B5B7-501B-4DF6-B6DB-CDEE090BCFA1}
+	EndGlobalSection
+EndGlobal
